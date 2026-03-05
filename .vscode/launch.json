@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/jeongminchan/Desktop/26-1/프로그래밍스튜디오",
+      "program": "/Users/jeongminchan/Desktop/26-1/프로그래밍스튜디오/build/Debug/outDebug"
+    }
+  ]
+}
